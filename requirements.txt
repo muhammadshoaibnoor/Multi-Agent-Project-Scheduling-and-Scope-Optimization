@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+ortools
+streamlit
+pytest
+mysql-connector-python
+google-genai
