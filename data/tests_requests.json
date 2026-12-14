@@ -1,0 +1,132 @@
+[
+  {
+    "id": 1,
+    "request": "Please add a Stripe checkout integration taking 4 days with 2 developers after Core Backend API.",
+    "expected_tasks": [
+      {"name": "Stripe Checkout Integration", "duration": 4, "demand": 2, "predecessors": [5]}
+    ]
+  },
+  {
+    "id": 2,
+    "request": "We need two-factor login security estimated at 3 days using 1 developer depending on Authentication Module.",
+    "expected_tasks": [
+      {"name": "Two-Factor Login Security", "duration": 3, "demand": 1, "predecessors": [4]}
+    ]
+  },
+  {
+    "id": 3,
+    "request": "Add a PDF analytics export for 3 days with 1 developer after Reporting Engine.",
+    "expected_tasks": [
+      {"name": "PDF Analytics Export", "duration": 3, "demand": 1, "predecessors": [10]}
+    ]
+  },
+  {
+    "id": 4,
+    "request": "Build an executive KPI widget taking 5 days with 2 developers once Dashboard Views is complete.",
+    "expected_tasks": [
+      {"name": "Executive KPI Widget", "duration": 5, "demand": 2, "predecessors": [9]}
+    ]
+  },
+  {
+    "id": 5,
+    "request": "Implement SMS alert templates taking 2 days with 1 developer after Notification Service.",
+    "expected_tasks": [
+      {"name": "SMS Alert Templates", "duration": 2, "demand": 1, "predecessors": [11]}
+    ]
+  },
+  {
+    "id": 6,
+    "request": "Create audit log tables taking 3 days with 1 developer after Database Schema; and add an admin audit viewer taking 4 days with 1 developer after Admin Panel Backend.",
+    "expected_tasks": [
+      {"name": "Audit Log Tables", "duration": 3, "demand": 1, "predecessors": [3]},
+      {"name": "Admin Audit Viewer", "duration": 4, "demand": 1, "predecessors": [6]}
+    ]
+  },
+  {
+    "id": 7,
+    "request": "Client wants dark mode theme tokens taking 3 days with 1 developer depending on UI Component Library.",
+    "expected_tasks": [
+      {"name": "Dark Mode Theme Tokens", "duration": 3, "demand": 1, "predecessors": [8]}
+    ]
+  },
+  {
+    "id": 8,
+    "request": "Integrate HubSpot CRM sync taking 6 days with 2 developers after Third-Party Integration and Core Backend API.",
+    "expected_tasks": [
+      {"name": "HubSpot CRM Sync", "duration": 6, "demand": 2, "predecessors": [5, 12]}
+    ]
+  },
+  {
+    "id": 9,
+    "request": "Add staging smoke tests taking 2 days with 1 developer after QA Integration Testing and Deployment Pipeline.",
+    "expected_tasks": [
+      {"name": "Staging Smoke Tests", "duration": 2, "demand": 1, "predecessors": [14, 15]}
+    ]
+  },
+  {
+    "id": 10,
+    "request": "We want a customer onboarding wizard for 1 week with 2 developers after Frontend Wireframes and Authentication Module.",
+    "expected_tasks": [
+      {"name": "Customer Onboarding Wizard", "duration": 5, "demand": 2, "predecessors": [4, 7]}
+    ]
+  },
+  {
+    "id": 11,
+    "request": "Add role-based permission middleware taking 4 days with 2 developers depending on Authentication Module and Admin Panel Backend.",
+    "expected_tasks": [
+      {"name": "Role-Based Permission Middleware", "duration": 4, "demand": 2, "predecessors": [4, 6]}
+    ]
+  },
+  {
+    "id": 12,
+    "request": "Build automated CSV invoice scheduler taking 3 days with 1 developer after Reporting Engine; and also add email invoice delivery taking 2 days with 1 developer after Notification Service.",
+    "expected_tasks": [
+      {"name": "Automated CSV Invoice Scheduler", "duration": 3, "demand": 1, "predecessors": [10]},
+      {"name": "Email Invoice Delivery", "duration": 2, "demand": 1, "predecessors": [11]}
+    ]
+  },
+  {
+    "id": 13,
+    "request": "Include API rate limiting taking 2 days with 1 developer after Core Backend API.",
+    "expected_tasks": [
+      {"name": "API Rate Limiting", "duration": 2, "demand": 1, "predecessors": [5]}
+    ]
+  },
+  {
+    "id": 14,
+    "request": "Develop mobile responsive navigation taking 4 days with 2 developers after Frontend Wireframes and UI Component Library.",
+    "expected_tasks": [
+      {"name": "Mobile Responsive Navigation", "duration": 4, "demand": 2, "predecessors": [7, 8]}
+    ]
+  },
+  {
+    "id": 15,
+    "request": "Add database backup encryption taking 3 days with 1 developer depending on Database Schema and Deployment Pipeline.",
+    "expected_tasks": [
+      {"name": "Database Backup Encryption", "duration": 3, "demand": 1, "predecessors": [3, 15]}
+    ]
+  },
+  {
+    "id": 16,
+    "request": "Build webhook retry queue taking 4 days with 1 developer after Third-Party Integration; followed by webhook load tests taking 2 days with 1 developer after Unit Test Suite.",
+    "expected_tasks": [
+      {"name": "Webhook Retry Queue", "duration": 4, "demand": 1, "predecessors": [12]},
+      {"name": "Webhook Load Tests", "duration": 2, "demand": 1, "predecessors": [13]}
+    ]
+  },
+  {
+    "id": 17,
+    "request": "Please build a campaign ROI comparison chart taking 5 days with 2 developers after Dashboard Views and Reporting Engine.",
+    "expected_tasks": [
+      {"name": "Campaign ROI Comparison Chart", "duration": 5, "demand": 2, "predecessors": [9, 10]}
+    ]
+  },
+  {
+    "id": 18,
+    "request": "Add OAuth Google sign-in taking 4 days with 1 developer after Authentication Module, and add OAuth integration tests taking 2 days with 1 developer after QA Integration Testing.",
+    "expected_tasks": [
+      {"name": "OAuth Google Sign-In", "duration": 4, "demand": 1, "predecessors": [4]},
+      {"name": "OAuth Integration Tests", "duration": 2, "demand": 1, "predecessors": [14]}
+    ]
+  }
+]
