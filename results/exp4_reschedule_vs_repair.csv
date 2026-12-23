@@ -1,0 +1,13 @@
+num_tasks,seed,strategy,old_makespan,new_makespan,missed_deadlines,overtime_cost,tasks_moved,runtime_sec
+15,42,reschedule,36,36,0,0.0,0,0.15077
+15,42,repair,36,36,0,0.0,0,0.00013
+15,43,reschedule,36,38,3,0.0,3,0.11659
+15,43,repair,36,44,2,2025.0,0,0.00012
+30,42,reschedule,64,66,21,1800.0,19,0.21843
+30,42,repair,64,72,10,3825.0,0,0.0002
+30,43,reschedule,56,57,5,0.0,5,0.24163
+30,43,repair,56,64,4,1575.0,0,0.00021
+60,42,reschedule,97,99,32,450.0,50,0.4549
+60,42,repair,97,105,24,2475.0,0,0.00044
+60,43,reschedule,95,99,16,4050.0,46,0.48363
+60,43,repair,95,102,22,4500.0,0,0.00047
